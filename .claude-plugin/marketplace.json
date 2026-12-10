@@ -7,6 +7,24 @@
       "description": "Discord messaging bridge (copy of anthropics/claude-plugins-official external_plugins/discord, with the janpie mention patch).",
       "category": "productivity",
       "source": "./plugins/discord"
+    },
+    {
+      "name": "avoid-ai-writing",
+      "description": "Audit and rewrite prose that reads as machine-generated (copy of wshobson/agents plugins/avoid-ai-writing, by Conor Bronsdon).",
+      "category": "documentation",
+      "source": "./plugins/avoid-ai-writing"
+    },
+    {
+      "name": "arm-cortex-microcontrollers",
+      "description": "ARM Cortex-M firmware expert agent for STM32 and similar boards (copy of wshobson/agents plugins/arm-cortex-microcontrollers, by Ryan Snodgrass).",
+      "category": "development",
+      "source": "./plugins/arm-cortex-microcontrollers"
+    },
+    {
+      "name": "teach",
+      "description": "Multi-session teaching workspace, run with /teach (copy of mattpocock/skills skills/productivity/teach).",
+      "category": "productivity",
+      "source": "./plugins/teach"
     }
   ]
 }
