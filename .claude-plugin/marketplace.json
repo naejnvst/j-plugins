@@ -19,12 +19,6 @@
       "description": "ARM Cortex-M firmware expert agent for STM32 and similar boards (copy of wshobson/agents plugins/arm-cortex-microcontrollers, by Ryan Snodgrass).",
       "category": "development",
       "source": "./plugins/arm-cortex-microcontrollers"
-    },
-    {
-      "name": "teach",
-      "description": "Multi-session teaching workspace, run with /teach (copy of mattpocock/skills skills/productivity/teach).",
-      "category": "productivity",
-      "source": "./plugins/teach"
     }
   ]
 }
