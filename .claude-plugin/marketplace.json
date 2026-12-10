@@ -1,0 +1,12 @@
+{
+  "name": "j-plugins",
+  "owner": { "name": "J" },
+  "plugins": [
+    {
+      "name": "discord",
+      "description": "Discord messaging bridge (copy of anthropics/claude-plugins-official external_plugins/discord, with the janpie mention patch).",
+      "category": "productivity",
+      "source": "./plugins/discord"
+    }
+  ]
+}
