@@ -19,6 +19,12 @@
       "description": "ARM Cortex-M firmware expert agent for STM32 and similar boards (copy of wshobson/agents plugins/arm-cortex-microcontrollers, by Ryan Snodgrass).",
       "category": "development",
       "source": "./plugins/arm-cortex-microcontrollers"
+    },
+    {
+      "name": "watch",
+      "description": "Watch a video (URL or file): frames plus captions (copy of bradautomates/claude-video, by Bradley Bonanno).",
+      "category": "productivity",
+      "source": "./plugins/watch"
     }
   ]
 }
